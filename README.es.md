@@ -4,6 +4,8 @@
 
 ![LibriAudio: pega el texto, pulsa play, marcapáginas a salvo](docs/screenshot-libriaudio-es.png)
 
+![Demo LibriAudio: importa, lee, marcapáginas, apagado — paso a paso](docs/demo-libriaudio-es.gif)
+
 Web app, tu **estudio de audiolibros local**: pega un texto o importa un .txt, los capítulos se dividen solos, el TTS lee frase por frase con resaltado, el marcapáginas sigue donde estabas, apagado para dormirte. Todos los datos quedan en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
