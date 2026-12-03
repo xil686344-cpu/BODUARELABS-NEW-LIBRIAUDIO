@@ -4,6 +4,8 @@
 
 ![LibriAudio : collez le texte, touchez lecture, marque-page sauf](docs/screenshot-libriaudio-fr.png)
 
+![Démo LibriAudio : importez, lisez, marque-page, arrêt — pas à pas](docs/demo-libriaudio-fr.gif)
+
 Web app, votre **studio de livres audio local** : collez un texte ou importez un .txt, les chapitres se découpent seuls, le TTS lit phrase par phrase avec surlignage, le marque-page reprend où vous étiez, arrêt programmé pour s’endormir. Toutes les données restent sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
