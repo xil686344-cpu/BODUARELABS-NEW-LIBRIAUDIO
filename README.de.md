@@ -4,6 +4,8 @@
 
 ![LibriAudio: Text einfügen, Play drücken, Lesezeichen sicher](docs/screenshot-libriaudio-de.png)
 
+![LibriAudio-Demo: importieren, lesen, Lesezeichen, Timer — Schritt für Schritt](docs/demo-libriaudio-de.gif)
+
 Web-App, dein **lokales Hörbuch-Studio**: Text einfügen oder .txt importieren, Kapitel teilen sich von selbst, TTS liest Satz für Satz mit Markierung, das Lesezeichen macht weiter wo du warst, Ausschalt-Timer zum Einschlafen. Alle Daten bleiben auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
