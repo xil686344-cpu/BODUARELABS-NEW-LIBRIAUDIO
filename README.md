@@ -4,6 +4,8 @@
 
 ![LibriAudio: paste text, press play, bookmark saved](docs/screenshot-libriaudio-en.png)
 
+![LibriAudio demo: import, play, bookmark, sleep timer — step by step](docs/demo-libriaudio-en.gif)
+
 Web app, your **local audiobook studio**: paste any text or import a .txt, chapters split themselves, TTS reads aloud sentence by sentence with highlight, bookmark resumes where you stopped, sleep timer for dozing off. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
