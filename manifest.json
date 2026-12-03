@@ -1,0 +1,15 @@
+{
+  "name": "★ LibriAudio",
+  "short_name": "LibriAudio",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#92400E",
+  "theme_color": "#92400E",
+  "icons": [
+   {
+    "src": "icon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml"
+   }
+  ]
+}
