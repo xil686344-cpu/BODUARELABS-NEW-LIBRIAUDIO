@@ -4,6 +4,8 @@
 
 ![LibriAudio: incolla il testo, premi play, segnalibro salvo](docs/screenshot-libriaudio-it.png)
 
+![Demo LibriAudio: importa, leggi, segnalibro, spegnimento — passo passo](docs/demo-libriaudio-it.gif)
+
 Web app, il tuo **studio di audiolibri locale**: incolla un testo o importa un .txt, i capitoli si dividono da soli, il TTS legge frase per frase con evidenziazione, il segnalibro riprende da dove eri, timer per addormentarti. Tutti i dati restano sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
